@@ -27,10 +27,9 @@ The infrastructure consists of routers, switches, firewalls, servers, workstatio
 - Prepare the infrastructure for subsequent routing and security configurations.
 
 ## 3. Network Topology
-
 ### Topology Diagram
 
-_Figure 1. Enterprise multi-branch network architecture simulated in Cisco Packet Tracer._
+_Figure 1. Enterprise multi-branch network architecture simulated in Cisco Packet Tracer. See the `images/day-01/` folder._
 
 ### Network Components
 
