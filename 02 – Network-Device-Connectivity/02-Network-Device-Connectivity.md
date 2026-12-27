@@ -20,6 +20,10 @@ The implementation consists of two interconnected sites connected through a dedi
 - Understand port mapping between interconnected network devices.
 
 ## 3. Network Architecture
+### Topology Diagram
+
+_Figure 1. Two-site network topology. See the `images/day-02/` folder._
+_Figure 2. Single-mode fiber link between R1 and R3. See the `images/day-02/` folder._
 
 The laboratory uses a two-site enterprise network architecture.
 
